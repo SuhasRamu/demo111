@@ -36,7 +36,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"resourceType\": \"Patient\",\n  \"name\": [\n    {\n      \"family\": \"Synthetic-InvalidDate-0015\",\n      \"given\": [\"TestPatient\"]\n    }\n  ],\n  \"gender\": \"female\",\n  \"birthDate\": \"1990-01-01\"\n}",
+          "raw": "{\n  \"resourceType\": \"Patient\",\n  \"name\": [\n    {\n      \"family\": \"Synthetic-InvalidDate-0002\",\n      \"given\": [\"TestPatient\"]\n    }\n  ],\n  \"gender\": \"female\",\n  \"birthDate\": \"1990-01-01\"\n}",
           "options": {
             "raw": {
               "language": "json"
