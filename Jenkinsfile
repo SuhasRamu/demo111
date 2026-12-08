@@ -22,8 +22,8 @@ pipeline {
         stage('Run Newman Tests') {
             steps {
                 bat '''
-                    npx newman run Healthcare-API.postman_collection.json ^
-                    -e Healthcare.postman_environment.json ^
+                    npx newman run Mycollection.json ^
+                    -e newenvironment.json ^
                     -r cli,htmlextra ^
                     --reporter-htmlextra-export healthcare-api-report.html
                 '''
